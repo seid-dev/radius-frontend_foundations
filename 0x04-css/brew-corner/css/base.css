@@ -1,0 +1,54 @@
+
+/* 1. Universal selector and box sizing */
+* {
+    box-sizing: border-box;
+}
+
+/* 2. Type selector */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5eee6;
+    margin: 0;
+    padding: 20px;
+}
+
+/* 3. Class selector */
+.site-header {
+    background-color: #3e2723;
+    padding: 15px;
+    margin-bottom: 30px;
+}
+
+/* Navigation links */
+.nav-link {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin-right: 10px;
+}
+
+/* ID selector */
+#welcome {
+    color: #3e2723;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Menu card class selector */
+.menu-card {
+    background-color: white;
+    padding: 20px;
+    border: 2px solid #8d6e63;
+    margin: 20px 0;
+}
+
+/* First paragraph colour rule */
+p {
+    color: #795548;
+}
+
+/* Descendant selector: more specific than p */
+.menu-card p {
+    color: #4e342e;
+}
