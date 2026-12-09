@@ -1,54 +1,40 @@
-
-/* 1. Universal selector and box sizing */
 * {
     box-sizing: border-box;
 }
 
-/* 2. Type selector */
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f5eee6;
+    font-family: "Poppins", Arial, sans-serif;
+    background-color: var(--color-bg);
+    color: var(--color-text);
     margin: 0;
-    padding: 20px;
+    padding: var(--space-md);
+    font-size: 1rem;
+    line-height: 1.6;
+    letter-spacing: 0.02em;
 }
 
-/* 3. Class selector */
-.site-header {
-    background-color: #3e2723;
-    padding: 15px;
-    margin-bottom: 30px;
+.header {
+    background-color: var(--color-primary);
+    padding: var(--space-md);
+    margin-bottom: var(--space-md);
 }
 
-/* Navigation links */
-.nav-link {
+.nav__link {
     display: inline-block;
-    color: white;
+    color: var(--color-bg);
+    padding: 0.8em 1.2em;
+    text-transform: uppercase;
     text-decoration: none;
-    padding: 10px 20px;
-    margin-right: 10px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
 }
 
-/* ID selector */
-#welcome {
-    color: #3e2723;
+.header__title {
+    color: var(--color-primary);
     text-align: center;
-    margin-bottom: 30px;
-}
-
-/* Menu card class selector */
-.menu-card {
-    background-color: white;
-    padding: 20px;
-    border: 2px solid #8d6e63;
-    margin: 20px 0;
-}
-
-/* First paragraph colour rule */
-p {
-    color: #795548;
-}
-
-/* Descendant selector: more specific than p */
-.menu-card p {
-    color: #4e342e;
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 0.03em;
+    margin-bottom: var(--space-md);
 }
